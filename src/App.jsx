@@ -438,7 +438,7 @@ function Step5({ dateInfo, food }) {
             <p className="text-rose-500 text-sm font-medium mb-4 text-left">Привет! 👋</p>
 
             <p className="text-rose-600 text-base leading-relaxed text-left mb-4">
-              Будь готова, я заеду за тобой 🚗
+              Будь готова!
             </p>
 
             <div className="bg-rose-50/80 rounded-2xl p-4 mb-4 text-left space-y-1.5">
